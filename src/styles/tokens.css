@@ -1,0 +1,64 @@
+/* Nethradhama design tokens — sourced from Brand Guidelines (Oct 2026) */
+:root {
+  /* Primary blues */
+  --blue-bay: #25397e;      /* Bay of Many Blue — origin, logo */
+  --blue-corp: #0d4096;     /* Deep Corporate Blue — authority */
+  --blue-navy: #084286;     /* Heritage Navy Blue — legacy */
+  --blue-azure: #0867d5;    /* Royal Azure Blue — digital only */
+
+  /* Secondary (use sparingly) */
+  --orange-sunset: #ff6705;
+  --orange-burnt: #eb643e;
+  --teal-turq: #40e0d0;
+  --teal-vibrant: #10bdac;
+
+  /* Neutrals (derived, cool-tinted to sit with the blues) */
+  --ink: #14213d;
+  --ink-2: #3d4a66;
+  --ink-3: #5f6b85;
+  --line: #dfe5f0;
+  --line-strong: #c4cee0;
+  --surface: #ffffff;
+  --surface-2: #f5f8fd;
+  --surface-3: #eaf1fb;
+  --surface-tint: #eff5fd;   /* soft-blue section band */
+  --teal-tint: #e7f8f6;
+  --orange-tint: #fff1e8;
+
+  /* Gradients (brand "digital only", kept subtle) */
+  --grad-prestige: linear-gradient(120deg, #25397e 0%, #0967d5 100%);
+  --grad-skytrust-soft: linear-gradient(180deg, #f2f7ff 0%, #ffffff 100%);
+
+  /* Type */
+  --font-head: "Poppins", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
+
+  --fs-xs: 0.8125rem;   /* 13 */
+  --fs-sm: 0.875rem;    /* 14 */
+  --fs-md: 1rem;        /* 16 */
+  --fs-lg: 1.125rem;    /* 18 */
+  --fs-xl: 1.375rem;    /* 22 */
+  --fs-2xl: clamp(1.625rem, 1.2rem + 1.6vw, 2.25rem);   /* 26–36 */
+  --fs-3xl: clamp(2rem, 1.45rem + 2.2vw, 3rem);         /* 32–48 */
+
+  /* Spacing (4pt scale) */
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 20px;
+  --sp-6: 24px; --sp-8: 32px; --sp-10: 40px; --sp-12: 48px; --sp-16: 64px;
+  --sp-20: 80px; --sp-24: 96px;
+  --section-y: clamp(64px, 5vw + 40px, 112px);
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgba(20, 33, 61, 0.06), 0 1px 1px rgba(20, 33, 61, 0.04);
+  --shadow-md: 0 8px 24px -8px rgba(13, 64, 150, 0.18);
+  --shadow-lg: 0 24px 48px -16px rgba(13, 64, 150, 0.25);
+
+  --container: 1200px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 72px;
+
+  --focus: 0 0 0 3px #fff, 0 0 0 5px var(--blue-azure);
+}

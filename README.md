@@ -1,5 +1,7 @@
 # Nethradhama — homepage prototype
 
+**Live prototype:** https://jbieyashvi.github.io/nethradhama-homepage-prototype/ (GitHub Pages, deployed on every push to `main`; hidden from search engines).
+
 A responsive, front-end-only homepage prototype for Nethradhama Super Speciality Eye Hospital, built from the brand guidelines as a reference for the Figma desktop and mobile designs. **Not a live site: nothing is deployed and the booking form sends nothing.**
 
 ## Preview
